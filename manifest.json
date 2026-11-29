@@ -1,0 +1,10 @@
+{
+  "id": "line-number",
+  "name": "Line Number",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Select whole lines from the gutter, then drag them to reorder, just like Notepad++.",
+  "author": "neuronsarealsocool",
+  "authorUrl": "https://github.com/neuronsarealsocool",
+  "isDesktopOnly": false
+}

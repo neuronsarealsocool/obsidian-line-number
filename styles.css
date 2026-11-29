@@ -1,0 +1,26 @@
+.lnr-enabled .cm-lineNumbers .cm-gutterElement {
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+  min-width: 2.5ch;
+  padding-inline: 8px;
+  font-variant-numeric: tabular-nums;
+}
+.lnr-enabled .cm-lineNumbers .cm-gutterElement:hover {
+  color: var(--text-normal);
+  background: var(--background-modifier-hover);
+}
+.lnr-enabled .cm-lineNumbers .lnr-selected {
+  color: var(--text-on-accent);
+  background: var(--interactive-accent);
+}
+.lnr-enabled.lnr-moving, .lnr-enabled.lnr-moving * {cursor: grabbing !important;}
+.lnr-enabled.lnr-selecting .cm-lineNumbers {cursor: ns-resize;}
+.lnr-enabled .lnr-drop-indicator {
+  position: absolute;
+  height: 3px;
+  background: var(--interactive-accent);
+  pointer-events: none;
+  z-index: 100;
+}
