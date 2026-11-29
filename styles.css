@@ -1,4 +1,5 @@
 .lnr-enabled .cm-lineNumbers .cm-gutterElement {
+  color: #fff;
   cursor: grab;
   user-select: none;
   -webkit-user-select: none;
@@ -8,11 +9,11 @@
   font-variant-numeric: tabular-nums;
 }
 .lnr-enabled .cm-lineNumbers .cm-gutterElement:hover {
-  color: var(--text-normal);
+  color: #fff;
   background: var(--background-modifier-hover);
 }
 .lnr-enabled .cm-lineNumbers .lnr-selected {
-  color: var(--text-on-accent);
+  color: #fff;
   background: var(--interactive-accent);
 }
 .lnr-enabled.lnr-moving, .lnr-enabled.lnr-moving * {cursor: grabbing !important;}

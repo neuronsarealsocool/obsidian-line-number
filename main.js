@@ -1,4 +1,4 @@
-/* Line Number v1.0.0 | MIT License */
+/* Line Number v1.0.1 | MIT License */
 "use strict";
 var __defProp = Object.defineProperty;
 var __getOwnPropDesc = Object.getOwnPropertyDescriptor;

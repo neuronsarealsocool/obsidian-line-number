@@ -1,6 +1,6 @@
 {
   "name": "obsidian-line-number",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Notepad++ style line selection and drag-to-reorder for Obsidian.",
   "private": true,
   "type": "module",
